@@ -473,6 +473,7 @@ section {
     font-size: 1rem;
     margin-bottom: 5px;
     color: #AEC3B0;
+    text-align: center;
 }
 
 .sidebar p {
@@ -526,6 +527,43 @@ section {
 
 .sidebar a {
 color: #EFF6E0;
+}
+
+/* ==========================================================================
+   BOTTONI SOTTO LA BIO - IDENTICI AI TAG DELLE CATEGORIE
+   ========================================================================== */
+
+.bio-actions-vertical {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap: 10px;               
+    margin: 20px 0;          
+    max-width: 100%;
+}
+
+.bio-actions-vertical .btn-portfolio {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    width: auto;             
+
+    /* 🌟 SPAZIATURA E FONT */
+    padding: 6px 10px;       /* Ridotto per togliere il bordo in eccesso */
+    font-size: 0.9rem;       /* Stessa dimensione esatta */
+
+    /* Stile coerente con i tag attuali */
+    color: #AEC3B0 !important;
+    border: 1px solid #598392 !important;
+    border-radius: 15px !important;
+    background-color: transparent !important;
+}
+
+/* Rimuove qualsiasi effetto visivo quando ci si passa sopra con il mouse */
+.bio-actions-vertical .btn-portfolio:hover {
+    color: #AEC3B0 !important;
+    border: 1px solid #598392 !important;
+    background-color: transparent !important;
 }
 
 /* BLOCCO SKILLS (FISSO) */
@@ -670,6 +708,7 @@ color: #EFF6E0;
 .category-tags {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center; 
     gap: 8px;
 }
 
@@ -700,6 +739,7 @@ color: #EFF6E0;
     transition: 0.2s;
 }
 
+
 /* HOVER */
 .category-tags a:hover {
     background-color: rgba(174,195,176,0.15);
@@ -717,6 +757,7 @@ color: #EFF6E0;
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
+    justify-content: center; 
 }
 
 .sidebar-categories span {
