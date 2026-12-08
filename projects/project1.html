@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisi LiDAR - Tamara Geodata</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+ <!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+
+    <a href="../index.html" class="logo">Tamara Geodata</a>
+
+    <ul class="nav-links">
+
+      <!-- ANALISI -->
+      <li class="dropdown">
+        <span>Analisi territoriale</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project1.html"> LiDAR - Castello di Gorizia</a></li>
+          <li><a href="../projects/project2.html"> Geoprocessing - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- REMOTE -->
+      <li class="dropdown">
+        <span>Telerilevamento</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project3.html"> Analisi Multispettrale - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- 3D -->
+      <li class="dropdown">
+        <span>Modellazione 3D</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project4.html"> Modellazione 3D - Corno Bussola</a></li>
+        </ul>
+      </li>
+
+      <!-- CARTOGRAFIA -->
+      <li class="dropdown">
+        <span>Cartografia</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project5.html"> Cartografia multiscala - Città di Bologna</a></li>
+          <li><a href="../projects/project6.html"> Atlante vette Alpi Apuane</a></li>
+          <li><a href="../projects/project8.html"> Pannello informativo - Parco Valsarmassa</a></li>
+        </ul>
+      </li>
+
+      <!-- WEB -->
+      <li class="dropdown">
+        <span>Web GIS</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project7.html">Mappa web interattiva - Parco del Monte Avic</a></li>
+          <li><a href="../projects/project9.html">Rilievo reti gas QField - Carrara</a></li>
+        </ul>
+      </li>
+
+    <!-- CONTATTI -->
+      <li><a href="../index.html#contact">Contatti</a></li>
+
+    </ul>
+  </div>
+</nav>
+
+
+
+<!-- NAVIGAZIONE RAPIDA TRA I PROGETTI -->
+<div style="display: flex; justify-content: center; gap: 15px; margin-top: 25px; flex-wrap: wrap;">
+    <!-- Sul primo progetto (project1), il tasto precedente punta all'ultimo (project9) -->
+    <a href="project9.html" class="map-button">❮ Precedente</a>
+    <a href="../index.html#griglia-progetti" class="map-button">Griglia Progetti</a>
+    <a href="project2.html" class="map-button">Successivo ❯</a>
+</div>
+
+
+    <main>
+    
+        <!-- PROGETTO 1 - LIDAR -->  
+<section id="project1" class="project-section active">
+    <h2>Analisi LiDAR e Classificazione Nuvola di Punti - Castello di Gorizia</h2>
+
+    <div class="project-card">
+        <h3>Descrizione</h3>
+
+        <p>
+        In questo progetto ho sviluppato un'analisi di dati LiDAR finalizzata all'interpretazione della struttura urbana e della distribuzione delle superfici nell'area del Castello di Gorizia. </p>
+        <p>
+        Il lavoro prevede la fusione e gestione di dataset LiDAR, con analisi dettagliata degli attributi principali come quota (Z), intensità e numero di ritorni, al fine di identificare pattern spaziali significativi.
+        </p>
+
+        <!-- PROCESSO -->
+      
+            <h3>Workflow</h3>
+            <p>
+            La nuvola di punti è stata classificata e filtrata utilizzando attributi come <i>Classification</i> e <i>Number of Returns</i>, permettendo la separazione tra superfici costruite e vegetazione.
+            </p>
+            <p>
+            Sono state inoltre sviluppate espressioni personalizzate in QGIS per l'estrazione selettiva di superfici compatte (coperture edilizie) e aree a maggiore densità vegetale.
+            </p>
+       
+
+        <!-- RISULTATO -->
+      
+            <h3>Output</h3>
+            <p>I risultati evidenziano una chiara distinzione spaziale tra aree urbanizzate e vegetazione, mostrando una maggiore concentrazione di copertura vegetale nelle zone periferiche.
+            </p>
+            <p>
+            L'analisi consente una lettura dettagliata della struttura urbana e delle relazioni tra elementi costruiti e naturali e risulta utile per analisi urbane ad alta risoluzione e valutazioni territoriali basate su dati 3D.
+            </p>
+       
+         <!-- IMMAGINI -->
+    <div class="project-visual">
+        <!-- MAIN -->
+        <img src="../images/01_lidar/00_main_lidar_small.jpg" 
+        data-full="../images/01_lidar/00_main_lidar.jpg" 
+        data-caption="Visualizzazione realistica del Modello Digitale di Superficie (DSM): Rappresentazione 3D texturizzata basata sulla classificazione della nuvola di punti LiDAR per distinguere tra vegetazione densa (verde) e strutture antropiche (rosso)."
+        class="clickable-image" alt="LiDAR analysis workflow classification">   
+	    <p class="label">Visualizzazione realistica del Modello Digitale di Superficie (DSM)</p>
+
+        <!-- GRID -->
+    <div class="project-gallery">
+        <div>        
+        <img src="../images/01_lidar/01_grid_Z.webp" 
+        data-full="../images/01_lidar/01_grid_Z.JPG" 
+        data-caption="Modello Digitale di Elevazione (DEM): Analisi ipsometrica per l'estrazione delle quote altimetriche. A destra, integrazione del rilievo ombreggiato (hillshade) per evidenziare la micro-morfologia del colle del Castello."
+        class="clickable-image" alt="LiDAR analysis workflow classification Z">
+        <p class="label">Modello Digitale di Elevazione (DEM)</p>
+        </div>
+
+        <div>
+        <img src="../images/01_lidar/02_grid_vegetazione_costruzioni_focus.webp" 
+        data-full="../images/01_lidar/02_grid_vegetazione_costruzioni_focus.JPG" 
+        data-caption="Zonizzazione e modellazione del Borgo Castello: Estrazione tematica dell'area monumentale e classificazione funzionale delle superfici costruite rispetto al contesto verde circostante."
+        class="clickable-image" alt="Zonizzazione e modellazione del Borgo Castello">
+        <p class="label">Zonizzazione e modellazione del Borgo Castello</p>
+        </div>
+
+        <div>
+        <img src="../images/01_lidar/03_grid_vegetazione.webp" 
+        data-full="../images/01_lidar/03_grid_vegetazione.JPG" 
+        data-caption="Analisi del Cover Vegetale: Isolamento dei punti LiDAR relativi alla vegetazione (Canopy Height Model). La vista 3D a destra mostra il volume e l'altezza delle chiome, essenziali per valutare l'impatto del verde sui manufatti storici."
+        class="clickable-image" alt="Analisi del Cover Vegetale">
+        <p class="label">Analisi del Cover Vegetale</p>
+        </div>
+
+        <div>
+        <img src="../images/01_lidar/04_grid_fabbricati.webp" 
+        data-full="../images/01_lidar/04_grid_fabbricati.JPG" 
+        data-caption="Estrazione del Tessuto Urbano: Isolamento delle superfici costruite (Building Extraction). La modellazione 3D permette l'analisi volumetrica degli edifici e l'allineamento dei fronti stradali nel borgo storico."
+        class="clickable-image" alt="Estrazione del Tessuto Urbano">
+        <p class="label">Estrazione del Tessuto Urbano</p>
+        </div>
+    </div>
+
+<div>
+    <p>L'elaborazione ha previsto la filtrazione della nuvola di punti per la rimozione del rumore e la successiva classificazione automatica e manuale dei ritorni LiDAR, 
+        permettendo la generazione di modelli ad alta risoluzione per l'analisi del rischio e la tutela del patrimonio architettonico.</p>
+</div>    
+</div>
+
+
+        <!-- CASI DI UTILIZZO-->
+         <div class="cases-block">
+<h3>Casi di utilizzo</h3>
+<ul class="use-case-list">
+  <li>Classificazione e mappatura delle superfici urbane</li>
+  <li>Analisi della densità e distribuzione della vegetazione</li>
+  <li>Interpretazione 3D del territorio e delle strutture</li>
+  <li>Supporto ai processi decisionali in ambito territoriale</li>
+</ul>
+         </div>
+
+        <p class="tools">
+            Tools: QGIS | LiDAR Data Processing | Point Cloud Classification | 3D Visualization
+        </p>
+    </div>
+
+</section>
+        <!-- FINE PROJECT 1 -->
+    </main>
+
+
+
+        <div class="back-to-top-container">
+        <a href="../index.html" class="btn-back-to-top">← Torna alla Home</a>
+    </div>
+
+    <!-- LIGHTBOX PER LO ZOOM E IL CAROSELLO DELLE IMMAGINI -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <span class="prev">&#10094;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Anteprima ingrandita">
+            <p id="caption"></p>
+        </div>
+        <span class="next">&#10095;</span>
+    </div>
+
+    <div id="footer-placeholder"></div>
+    <script src="../script.js"></script>
+</body>
+</html>

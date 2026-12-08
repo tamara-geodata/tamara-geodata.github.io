@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlante - Tamara Geodata</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+ <!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+
+    <a href="../index.html" class="logo">Tamara Geodata</a>
+
+    <ul class="nav-links">
+
+      <!-- ANALISI -->
+      <li class="dropdown">
+        <span>Analisi territoriale</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project1.html"> LiDAR - Castello di Gorizia</a></li>
+          <li><a href="../projects/project2.html"> Geoprocessing - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- REMOTE -->
+      <li class="dropdown">
+        <span>Telerilevamento</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project3.html"> Analisi Multispettrale - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- 3D -->
+      <li class="dropdown">
+        <span>Modellazione 3D</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project4.html"> Modellazione 3D - Corno Bussola</a></li>
+        </ul>
+      </li>
+
+      <!-- CARTOGRAFIA -->
+      <li class="dropdown">
+        <span>Cartografia</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project5.html"> Cartografia multiscala - Città di Bologna</a></li>
+          <li><a href="../projects/project6.html"> Atlante vette Alpi Apuane</a></li>
+          <li><a href="../projects/project8.html"> Pannello informativo - Parco Valsarmassa</a></li>
+        </ul>
+      </li>
+
+      <!-- WEB -->
+      <li class="dropdown">
+        <span>Web GIS</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project7.html">Mappa web interattiva - Parco del Monte Avic</a></li>
+          <li><a href="../projects/project9.html">Rilievo reti gas QField - Carrara</a></li>
+        </ul>
+      </li>
+
+    <!-- CONTATTI -->
+      <li><a href="../index.html#contact">Contatti</a></li>
+
+    </ul>
+  </div>
+</nav>
+
+<!-- NAVIGAZIONE RAPIDA TRA I PROGETTI -->
+<div style="display: flex; justify-content: center; gap: 15px; margin-top: 25px; flex-wrap: wrap;">
+    <!-- Sul primo progetto (project1), il tasto precedente punta all'ultimo (project9) -->
+    <a href="project5.html" class="map-button">❮ Precedente</a>
+    <a href="../index.html#griglia-progetti" class="map-button">Griglia Progetti</a>
+    <a href="project7.html" class="map-button">Successivo ❯</a>
+</div>
+
+
+    <main>
+
+   <!-- PROGETTO 6 - ATLANTE --> 
+    <section id="project6" class="project-section active">
+    <h2>Atlante cartografico - Vette delle Alpi Apuane (Toscana)</h2>
+
+    <div class="project-card">
+        
+        <h3>Descrizione</h3>
+        <p>Ho progettato e realizzato un atlante cartografico dedicato alle principali vette delle Alpi Apuane, con l'obiettivo di rappresentare il territorio attraverso schede sintetiche, coerenti e facilmente leggibili.
+        </p>
+        <p>Il progetto applica i principi della cartografia multiscala in un contesto naturale, trasformando dati geografici complessi in un sistema di rappresentazione chiaro e strutturato.
+        </p>
+
+        <!-- PROCESSO -->
+            <h3>Workflow</h3>
+            <p>Il lavoro è stato sviluppato a partire dalla definizione di un modello cartografico replicabile, utilizzato per la creazione delle singole tavole dell'atlante.
+            </p>
+            <p>Sono stati applicati:</p>
+            <ul class="use-case-list">
+            <li>criteri di generalizzazione cartografica in funzione della scala</li>
+            <li>progettazione di una simbologia coerente tra tutte le tavole</li>
+            <li>gestione della gerarchia visiva per evidenziare gli elementi principali (vette, sentieri, morfologia)</li>
+            <li>organizzazione standardizzata del layout per garantire uniformità tra le schede</li>
+            <li>esportazione in formato stampa</li>
+        </ul>
+
+
+        <!-- RISULTATO -->
+            <h3>Output</h3>
+            <p>Il risultato è un atlante composto da più tavole cartografiche, ciascuna dedicata a una specifica vetta, strutturate secondo uno schema uniforme. 
+            </p>
+            <p>
+            Le mappe mantengono coerenza visiva e leggibilità, permettendo un confronto immediato tra diverse aree e facilitando la consultazione anche da parte di utenti non tecnici.</p>
+
+        <!-- IMMAGINI -->
+        <div class="project-visual">
+        <!-- MAIN -->
+        <img src="../images/06_Atlante/main.jpg"
+        data-caption="La struttura delle schede Atlante è stata pensata per fornire agli utenti un quadro generale dell'area presa in esame, partendo dal contesto, fino alla mappa geografica localizzata dell'area"
+        class="clickable-image" alt="Anteprime schede Atlante">   
+        <p class="label"> Anteprima schede: Monte Pisanino, Pania della Croce</p>
+      
+
+       <div class="container-link">
+        <a href="../pages/atlante.html" target="_blank" class="external-link map-button"> Apri Atlante completo →</a>
+       </div>
+
+        <div class="project-gallery">
+        <!-- GRID -->
+        <div>
+        <img src="../images/06_Atlante/A_intestazione_mappa_small.jpg" 
+            data-full="../images/06_Atlante/A_intestazione_mappa.png" 
+            data-caption="Rappresentazione altimetrica della vetta e localizzazione dei punti di interesse" 
+            class="clickable-image" alt="Mappa della vetta">
+        	<p class="label">Mappa topografica</p>
+        </div>
+        <div>
+        <img src="../images/06_Atlante/B_informazioni_vista_small.jpg" 
+            data-full="../images/06_Atlante/B_informazioni_vista.png" 
+            data-caption="Tabella riepilogativa delle informazioni geografiche e immagine rappresentativa della vetta" 
+            class="clickable-image" alt="Informazioni geografiche e immagine">
+        	<p class="label">Informazioni geografiche e immagine</p>
+        </div>
+        <div>
+        <img src="../images/06_Atlante/C_legenda_small.jpg" 
+            data-full="../images/06_Atlante/C_legenda.png" 
+            data-caption="Legenda generale delle aree e delle istanze topografiche" 
+            class="clickable-image" alt="Legenda">
+        	<p class="label">Legenda</p>
+        </div>
+        <div>
+        <img src="../images/06_Atlante/D_mappe_inquadramento_small.jpg" 
+            data-full="../images/06_Atlante/D_mappe_inquadramento.png" 
+            data-caption="Mappe di inquadramento regionale e comunale con identificazione della vetta rappresentata nella scheda" 
+            class="clickable-image" alt="Mappe di inquadramento">
+        	<p class="label">Mappe di inquadramento</p>
+        </div>
+        </div>
+    </div>
+
+       <div>
+        <p>La struttura dell'atlante consente di trasformare il dato geografico in uno strumento narrativo, combinando rigore tecnico e chiarezza visiva.</p>
+	    </div>
+
+        <!-- CASI DI UTILIZZO-->
+        <div class="cases-block">
+        <h3>Casi di utilizzo</h3>
+        <ul class="use-case-list">
+            <li>Produzione editoriale cartografica</li>
+            <li>Supporto alla fruizione escursionistica</li>
+            <li>Comunicazione e valorizzazione del territorio</li>
+            <li>Materiale informativo per enti e parchi naturali</li>
+        </ul>
+
+        <p class="tools">
+            Tools: QGIS | Cartography | Layout design | Print maps | Data visualization
+        </p>
+    </div>
+
+</section>
+
+
+      <!-- FINE PROJECT 6 -->
+    </main>
+
+
+
+        <div class="back-to-top-container">
+        <a href="../index.html" class="btn-back-to-top">← Torna alla Home</a>
+    </div>
+
+    <!-- LIGHTBOX PER LO ZOOM E IL CAROSELLO DELLE IMMAGINI -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <span class="prev">&#10094;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Anteprima ingrandita">
+            <p id="caption"></p>
+        </div>
+        <span class="next">&#10095;</span>
+    </div>
+
+    <div id="footer-placeholder"></div>
+    <script src="../script.js"></script>
+</body>
+</html>

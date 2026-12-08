@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modellazione 3D - Tamara Geodata</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+ <!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+
+    <a href="../index.html" class="logo">Tamara Geodata</a>
+
+    <ul class="nav-links">
+
+      <!-- ANALISI -->
+      <li class="dropdown">
+        <span>Analisi territoriale</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project1.html"> LiDAR - Castello di Gorizia</a></li>
+          <li><a href="../projects/project2.html"> Geoprocessing - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- REMOTE -->
+      <li class="dropdown">
+        <span>Telerilevamento</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project3.html"> Analisi Multispettrale - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- 3D -->
+      <li class="dropdown">
+        <span>Modellazione 3D</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project4.html"> Modellazione 3D - Corno Bussola</a></li>
+        </ul>
+      </li>
+
+      <!-- CARTOGRAFIA -->
+      <li class="dropdown">
+        <span>Cartografia</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project5.html"> Cartografia multiscala - Città di Bologna</a></li>
+          <li><a href="../projects/project6.html"> Atlante vette Alpi Apuane</a></li>
+          <li><a href="../projects/project8.html"> Pannello informativo - Parco Valsarmassa</a></li>
+        </ul>
+      </li>
+
+      <!-- WEB -->
+      <li class="dropdown">
+        <span>Web GIS</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project7.html">Mappa web interattiva - Parco del Monte Avic</a></li>
+          <li><a href="../projects/project9.html">Rilievo reti gas QField - Carrara</a></li>
+        </ul>
+      </li>
+
+    <!-- CONTATTI -->
+      <li><a href="../index.html#contact">Contatti</a></li>
+
+    </ul>
+  </div>
+</nav>
+
+<!-- NAVIGAZIONE RAPIDA TRA I PROGETTI -->
+<div style="display: flex; justify-content: center; gap: 15px; margin-top: 25px; flex-wrap: wrap;">
+    <!-- Sul primo progetto (project1), il tasto precedente punta all'ultimo (project9) -->
+    <a href="project3.html" class="map-button">❮ Precedente</a>
+    <a href="../index.html#griglia-progetti" class="map-button">Griglia Progetti</a>
+    <a href="project5.html" class="map-button">Successivo ❯</a>
+</div>
+
+
+    <main>
+
+      <!-- PROGETTO 4 - MODELLAZIONE 3D --> 
+
+    <section id="project4" class="project-section active">
+    <h2>Visualizzazione 3D e analisi territoriale - Corno Bussola, Val d'Ayas (Valle d'Aosta)</h2>
+
+    <div class="project-card">
+        
+        <h3>Descrizione</h3>
+        <p>
+        Ho sviluppato un'analisi territoriale dell'area del Corno Bussola attraverso la costruzione di un modello tridimensionale del terreno, con l'obiettivo di interpretare la morfologia e la distribuzione degli elementi naturali in relazione allo spazio.
+        </p>
+        <p>Il progetto integra dati altimetrici e cartografici per generare una rappresentazione 3D dettagliata, utile alla lettura delle caratteristiche geomorfologiche e paesaggistiche del territorio.
+        </p>
+
+        <!-- PROCESSO -->
+            <h3>Workflow</h3>
+            <p>Il modello è stato realizzato a partire da un DTM (Digital Terrain Model), successivamente elaborato per ottenere una visualizzazione tridimensionale realistica attraverso l'uso di:</p>
+            <ul class="use-case-list">
+            <li>tecniche di ombreggiatura (hillshade) per enfatizzare la morfologia del terreno</li>
+            <li>integrazione con layer tematici per migliorare l'interpretazione spaziale</li>
+            <li>regolazioni di scala e prospettiva per una restituzione visiva efficace</li>
+
+        <!-- RISULTATO -->
+            <h3>Output</h3>
+            <p>Il risultato finale è una rappresentazione tridimensionale del territorio che consente una lettura immediata delle forme del rilievo, delle pendenze e della distribuzione degli elementi naturali. 
+            </p>
+            <p>
+            La visualizzazione 3D migliora la comprensione spaziale rispetto alla cartografia tradizionale, evidenziando relazioni morfologiche difficilmente percepibili in 2D.</p>
+
+            
+ <!-- IMMAGINI -->
+    <div class="project-visual">
+        <!-- MAIN -->
+        <img src="../images/04_modellazione_3D/01_cornobussola_small.jpg" 
+        data-full="../images/04_modellazione_3D/01_cornobussola_main.jpg"
+        data-caption="Modellazione 3D del bacino montano del Corno Bussola (3.023 m). La prospettiva Sud-Est evidenzia l'articolata morfologia del versante e la distribuzione del manto vegetale su base satellitare."
+        class="clickable-image" alt="Vista 3D Sud-Est Corno Bussola">   
+	    <p class="label">Vista Sud-Est Corno Bussola</p>
+
+        <!-- GRID -->
+    <div class="project-gallery">
+        <div>
+        <img src="../images/04_modellazione_3D/02_hillshade_small.webp" 
+            data-full="../images/04_modellazione_3D/02_hillshade.jpg" 
+            data-caption="Analisi comparativa: l'integrazione del modello Hillshade con dataset vettoriali (Corine Land Cover) e ortofoto satellitari ottimizza la fotointerpretazione delle unità fisiografiche e delle coperture del suolo." 
+            class="clickable-image" alt="Hillshade map">
+        	<p class="label">Mappa di ombreggiatura</p>
+        </div>
+    <div>
+        <img src="../images/04_modellazione_3D/03_slope_small.webp" 
+        data-full="../images/04_modellazione_3D/03_slope.jpg" 
+        data-caption="Carta delle pendenze derivata da DTM (Digital Terrain Model). La classificazione cromatica distingue le aree pianeggianti e di fondovalle (verde), i versanti a moderata acclività (giallo) e le pareti rocciose a pendenza critica (rosso)." 
+        class="clickable-image" alt="Slope map">
+        <p class="label">Mappa di pendenza in gradi</p>
+        </div>
+        <div>
+        <img src="../images/04_modellazione_3D/04_Vista_3D_SW_small.webp" 
+        data-full="../images/04_modellazione_3D/04_Vista_3D_SW.jpg" 
+        data-caption="Vista prospettica Sud-Ovest. La modellazione mette in risalto la continuità dei crinali e la profondità dei solchi vallivi secondari rispetto alla dorsale principale." 
+        class="clickable-image" alt="Vista 3D Sud-Ovest Corno Bussola">
+        <p class="label">Vista Sud-Ovest Corno Bussola</p> 
+    </div>
+    <div>
+        <img src="../images/04_modellazione_3D/05_dettaglio_vista_NE_small.webp" 
+        data-full="../images/04_modellazione_3D/05_dettaglio_vista_NE.jpg" 
+        data-caption="Analisi morfologica del settore Nord-Est: evidenza dei circhi glaciali e del sistema idrografico di alta quota. La visualizzazione 3D permette di apprezzare la connessione tra i bacini lacustri e l'evoluzione geomorfologica dei depositi di versante." 
+        class="clickable-image" alt="Dettaglio 3D area Nord-Est Corno Bussola">
+        <p class="label">Dettaglio area Nord-Est Corno Bussola</p> 
+    </div>
+    </div>
+</div>
+
+    <div>
+    <p>La rappresentazione tridimensionale mi ha permesso di trasformare il dato altimetrico in uno strumento interpretativo, permettendo una lettura del territorio in chiave analitica e comunicativa.</p>
+    </div>
+
+
+        <!-- CASI DI UTILIZZO-->
+        <div class="cases-block">
+        <h3>Casi di utilizzo</h3>
+        <ul class="use-case-list">
+            <li>Analisi geomorfologica del territorio</li>
+            <li>Supporto alla pianificazione territoriale</li>
+            <li>Comunicazione e divulgazione del paesaggio</li>
+            <li>Visualizzazione avanzata per studi ambientali</li>
+        </ul>
+        </div>
+
+        <p class="tools">
+            Tools: QGIS | DTM | 3D visualization | Terrain analysis | Corine Land Cover
+        </p>
+    </div>
+
+</section>
+
+        <!-- FINE PROJECT 4 -->
+    </main>
+
+
+
+        <div class="back-to-top-container">
+        <a href="../index.html" class="btn-back-to-top">← Torna alla Home</a>
+    </div>
+
+    <!-- LIGHTBOX PER LO ZOOM E IL CAROSELLO DELLE IMMAGINI -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <span class="prev">&#10094;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Anteprima ingrandita">
+            <p id="caption"></p>
+        </div>
+        <span class="next">&#10095;</span>
+    </div>
+
+    <div id="footer-placeholder"></div>
+    <script src="../script.js"></script>
+</body>
+</html>

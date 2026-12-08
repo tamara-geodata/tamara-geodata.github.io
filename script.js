@@ -9,7 +9,7 @@ if (footerPlaceholder) {
     footerPlaceholder.innerHTML = `
         <footer>
             © 2026 Tamara Ottaviani | GIS & Spatial Data Portfolio 
-            <span style="opacity: 0.5; font-size: 0.8rem; margin-left: 10px;">v 1.4</span>
+            <span style="opacity: 0.5; font-size: 0.8rem; margin-left: 10px;">v 2.0</span>
         </footer>
     `;
 }

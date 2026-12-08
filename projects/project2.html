@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geoprocessing modeler - Tamara Geodata</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+ <!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+
+    <a href="../index.html" class="logo">Tamara Geodata</a>
+
+    <ul class="nav-links">
+
+      <!-- ANALISI -->
+      <li class="dropdown">
+        <span>Analisi territoriale</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project1.html"> LiDAR - Castello di Gorizia</a></li>
+          <li><a href="../projects/project2.html"> Geoprocessing - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- REMOTE -->
+      <li class="dropdown">
+        <span>Telerilevamento</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project3.html"> Analisi Multispettrale - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- 3D -->
+      <li class="dropdown">
+        <span>Modellazione 3D</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project4.html"> Modellazione 3D - Corno Bussola</a></li>
+        </ul>
+      </li>
+
+      <!-- CARTOGRAFIA -->
+      <li class="dropdown">
+        <span>Cartografia</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project5.html"> Cartografia multiscala - Città di Bologna</a></li>
+          <li><a href="../projects/project6.html"> Atlante vette Alpi Apuane</a></li>
+          <li><a href="../projects/project8.html"> Pannello informativo - Parco Valsarmassa</a></li>
+        </ul>
+      </li>
+
+      <!-- WEB -->
+      <li class="dropdown">
+        <span>Web GIS</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project7.html">Mappa web interattiva - Parco del Monte Avic</a></li>
+          <li><a href="../projects/project9.html">Rilievo reti gas QField - Carrara</a></li>
+        </ul>
+      </li>
+
+    <!-- CONTATTI -->
+      <li><a href="../index.html#contact">Contatti</a></li>
+
+    </ul>
+  </div>
+</nav>
+
+
+
+<!-- NAVIGAZIONE RAPIDA TRA I PROGETTI -->
+<div style="display: flex; justify-content: center; gap: 15px; margin-top: 25px; flex-wrap: wrap;">
+    <!-- Sul primo progetto (project1), il tasto precedente punta all'ultimo (project9) -->
+    <a href="project1.html" class="map-button">❮ Precedente</a>
+    <a href="../index.html#griglia-progetti" class="map-button">Griglia Progetti</a>
+    <a href="project3.html" class="map-button">Successivo ❯</a>
+</div>
+
+
+    <main>
+    
+         <!-- PROGETTO 2 - WORKFLOW MODELER --> 
+<section id="project2" class="project-section active">
+    <h2>Geoprocessing modeler per l'analisi ambientale - Alpi Apuane (Toscana)</h2>
+
+    <div class="project-card">
+        
+        <h3>Descrizione</h3>
+        <p>
+        In questo progetto ho sviluppato un'analisi geospaziale delle attività estrattive nelle Alpi Apuane (Toscana), finalizzata a valutare l'interazione tra aree di cava e vincoli ambientali.
+        </p>
+        <p>Il progetto integra diversi dataset geografici, tra cui uso del suolo, aree protette, perimetri estrattivi e morfologia del terreno (pendenza), per analizzare la distribuzione spaziale delle cave e il loro potenziale impatto sul territorio.
+        </p>
+        <div class="project-visual">
+        <img src="../images/02_geoprocessing/01_area_parco_small.jpg" 
+        data-full="../images/02_geoprocessing/01_area_parco.jpg" 
+        data-caption="Inquadramento territoriale del Parco Regionale delle Alpi Apuane. La superficie totale monitorata dall'Ente Parco (509 km²) comprende l'Area Protetta (206 km²) e le Aree Contigue (303 km²)."
+        class="clickable-image" alt="Area Parco Regionale Alpi Apuane">   
+	    <p class="label">Area territoriale del Parco Regionale delle Alpi Apuane (206kmq)</p>
+        </div>
+
+        <!-- PROCESSO -->
+            <h3>Workflow</h3>
+            <p>Il modello di geoprocessing combina dati raster e vettoriali attraverso operazioni di classificazione e overlay, permettendo un'analisi strutturata dei fattori ambientali e delle condizioni di rischio.</p>
+       
+
+        <!-- RISULTATO -->
+            <h3>Output</h3>
+            <p>
+            La mappa finale evidenzia le aree di cava in relazione agli ecosistemi protetti e alla morfologia del terreno, permettendo di individuare rapidamente le zone a maggiore criticità e supportando valutazioni ambientali e decisionali. 
+            </p>
+
+         <!-- IMMAGINI -->
+        <!-- GRID -->
+    <div class="project-visual">
+    <div class="project-gallery">
+        <div>
+        <img src="../images/02_geoprocessing/02_elementi_naturali_small.jpg" 
+            data-full="../images/02_geoprocessing/02_elementi_naturali.jpg" 
+            data-caption="Carta degli elementi geomorfologici e degli ecosistemi tutelati. Localizzazione di picchi montuosi, sorgenti, doline e zonizzazione del Parco (Riserva Generale, Integrale, Aree di Protezione e Contigue)" 
+            class="clickable-image" alt="Elementi naturali nel Parco">
+        	<p class="label">Aree ed elementi naturali del Parco</p>
+        </div>
+        <div>
+        <img src="../images/02_geoprocessing/03_aree_estrattive_small.jpg" 
+            data-full="../images/02_geoprocessing/03_aree_estrattive.jpg" 
+            data-caption="Distribuzione spaziale dei siti estrattivi attivi all'interno dei confini amministrativi del Parco e delle zone limitrofe." 
+            class="clickable-image" alt="Aree estrattive">
+        	<p class="label">Aree estrattive interne al Parco</p>
+        </div>
+        <div>
+        <img src="../images/02_geoprocessing/06_workflow_1_small.jpg" 
+            data-full="../images/02_geoprocessing/06_workflow_1.jpg" 
+            data-caption="Geoprocessing Workflow (Fase 1): Filtraggio e selezione spaziale dei siti estrattivi interni al perimetro dell'Area Protetta." 
+            class="clickable-image" alt="Workflow aree estrattive interne al parco">
+        	<p class="label">Workflow: Aree estrattive interne al Parco</p>
+        </div>
+        <div>
+        <img src="../images/02_geoprocessing/06_workflow_2_small.jpg" 
+            data-full="../images/02_geoprocessing/06_workflow_2.jpg" 
+            data-caption="Analisi Multicriterio (Fase 2): Identificazione delle aree estrattive ad alto impatto e valutazione della vulnerabilità ambientale per ecosistemi e sistemi carsici." 
+            class="clickable-image" alt="Workflow ecosistemi a rischio">
+        	<p class="label">Workflow: valutazione ecosistemi a rischio</p>
+        </div>
+        <div>
+        <img src="../images/02_geoprocessing/04_risultato_cave_small.jpg" 
+            data-full="../images/02_geoprocessing/04_risultato_cave.jpg" 
+            data-caption="Output Analisi: Identificazione dei siti estrattivi a massima criticità ambientale in base ai parametri di pendenza e prossimità." 
+            class="clickable-image" alt="Risultato maggior impatto aree estrattive">
+        	<p class="label">Risultato: Aree estrattive a maggior impatto ambientale</p>
+        </div>
+        <div>
+        <img src="../images/02_geoprocessing/05_risultato_ecosistemi_tutelati_small.jpg" 
+            data-full="../images/02_geoprocessing/05_risultato_ecosistemi_tutelati.jpg" 
+            data-caption="Analisi di prossimità (Buffer): Identificati 111 ecosistemi tutelati a rischio elevato (distanza <300m da cave) e doline carsiche vulnerabili (distanza <500m)." 
+            class="clickable-image" alt="Risultato maggior ecosistemi tutelati a rischio">
+        	<p class="label">Risultato: Ecosistemi a maggior rischio ambientale</p>
+        </div>
+    </div>
+
+       <div class="container-link">
+        <a href="../pages/modello_impatto_aree_tutelate.html" target="_blank" class="external-link map-button"> Apri descrizione completa del processo →</a>
+       </div>
+
+       <div>L'algoritmo è stato sviluppato secondo una logica modulare, rendendolo uno strumento <b>estensibile</b> e <b>replicabile</b> in altri contesti geografici. La struttura del modello permette l'integrazione di nuovi parametri ambientali, garantendo flessibilità per analisi su diverse scale territoriali.
+        </div>
+        <div class="container-link">
+        <a href="../script/modello_impatto_aree_tutelate.txt" target="_blank" class="external-link map-button"> Visualizza script Python (.txt) →</a>
+       </div>
+        <div class="container-link">
+        <a href="../script/modello_impatto_aree_tutelate.py" target="_blank" class="external-link map-button"> Scarica script Python →</a>
+       </div>
+
+    </div>
+
+        <!-- CASI DI UTILIZZO-->
+        <h3>Casi di utilizzo</h3>
+        <ul class="use-case-list">
+            <li><b>Monitoraggio dei Sistemi Carsici:</b> Analisi della vulnerabilità degli acquiferi profondi rispetto all'attività estrattiva in aree a forte vocazione carsica</li>
+            <li><b>Ripristino Ambientale e Cave Dismesse:</b> Supporto alla localizzazione di aree prioritarie per progetti di rinaturalizzazione e recupero morfologico post-estrattivo</li>
+            <li><b>Analisi del Rischio Geomorfologico:</b> Valutazione della stabilità dei versanti in relazione all'interazione tra pendenze elevate e attività antropiche intensive</li>
+            <li><b>Supporto alle Certificazioni Ambientali:</b> Produzione di reportistica automatizzata per il rilascio di autorizzazioni in conformità alle direttive Habitat e Rete Natura 2000</li>
+        </ul>
+        <div>
+        <p class="tools">
+            Tools: QGIS | Geoprocessing Modeler | Python | Spatial Analysis | Corine Land Cover
+        </p>
+        </div>
+    </div>
+
+</section>
+        <!-- FINE PROJECT 2 -->
+    </main>
+
+        <div class="back-to-top-container">
+        <a href="../index.html" class="btn-back-to-top">← Torna alla Home</a>
+    </div>
+
+    <!-- LIGHTBOX PER LO ZOOM E IL CAROSELLO DELLE IMMAGINI -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <span class="prev">&#10094;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Anteprima ingrandita">
+            <p id="caption"></p>
+        </div>
+        <span class="next">&#10095;</span>
+    </div>
+
+    <div id="footer-placeholder"></div>
+    <script src="../script.js"></script>
+</body>
+</html>

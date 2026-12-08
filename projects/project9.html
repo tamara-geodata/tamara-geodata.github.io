@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rilievo reti con QField - Tamara Geodata</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+ <!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+
+    <a href="../index.html" class="logo">Tamara Geodata</a>
+
+    <ul class="nav-links">
+
+      <!-- ANALISI -->
+      <li class="dropdown">
+        <span>Analisi territoriale</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project1.html"> LiDAR - Castello di Gorizia</a></li>
+          <li><a href="../projects/project2.html"> Geoprocessing - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- REMOTE -->
+      <li class="dropdown">
+        <span>Telerilevamento</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project3.html"> Analisi Multispettrale - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- 3D -->
+      <li class="dropdown">
+        <span>Modellazione 3D</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project4.html"> Modellazione 3D - Corno Bussola</a></li>
+        </ul>
+      </li>
+
+      <!-- CARTOGRAFIA -->
+      <li class="dropdown">
+        <span>Cartografia</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project5.html"> Cartografia multiscala - Città di Bologna</a></li>
+          <li><a href="../projects/project6.html"> Atlante vette Alpi Apuane</a></li>
+          <li><a href="../projects/project8.html"> Pannello informativo - Parco Valsarmassa</a></li>
+        </ul>
+      </li>
+
+      <!-- WEB -->
+      <li class="dropdown">
+        <span>Web GIS</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project7.html">Mappa web interattiva - Parco del Monte Avic</a></li>
+          <li><a href="../projects/project9.html">Rilievo reti gas QField - Carrara</a></li>
+        </ul>
+      </li>
+
+    <!-- CONTATTI -->
+      <li><a href="../index.html#contact">Contatti</a></li>
+
+    </ul>
+  </div>
+</nav>
+
+<!-- NAVIGAZIONE RAPIDA TRA I PROGETTI -->
+<div style="display: flex; justify-content: center; gap: 15px; margin-top: 25px; flex-wrap: wrap;">
+    <!-- Sul primo progetto (project1), il tasto precedente punta all'ultimo (project9) -->
+    <a href="project8.html" class="map-button">❮ Precedente</a>
+    <a href="../index.html#griglia-progetti" class="map-button">Griglia Progetti</a>
+    <a href="project1.html" class="map-button">Successivo ❯</a>
+</div>
+
+
+    <main>
+        
+   <!-- PROGETTO 9 - QFIELD Reti Gas Carrara --> 
+    <section id="project9" class="project-section active">
+    <h2>Rilievo as-built e contabilità tecnica di reti Gas con QField - Carrara (MS)</h2>
+
+    <div class="project-card">
+        
+        <h3>Descrizione</h3>
+        <p>Ho progettato e sviluppato un flusso di lavoro digitale end-to-end finalizzato al rilievo <em>As-Built</em> e alla contabilità tecnica di reti infrastrutturali (gas e acqua) posate in trincea, applicato a un tracciato simulato lungo l'asse di Via Roma nel centro storico di Carrara (MS).
+        </p>
+        <p>Il progetto nasce dall'esigenza operativa di superare i tradizionali brogliacci cartacei di cantiere, soggetti a smarrimenti e refusi, trasformando la raccolta dati sul campo in un processo standardizzato, geolocalizzato e pronto per il computo metrico.
+        </p>
+        <p><em>Nota metodologica: il progetto costituisce una simulazione tecnica elaborata come project work per il corso ufficiale QField per QGIS, applicando criteri reali di cantiere su un tracciato di prova.</em>
+        </p>
+
+        <!-- PROCESSO -->
+        <h3>Workflow</h3>
+        <p>Il sistema è stato strutturato in tre fasi distinte tra ufficio e cantiere:</p>
+        <ul class="use-case-list">
+            <li><strong>Progettazione Database e Moduli Mobile (QGIS):</strong> strutturazione di un GeoPackage relazionale (<em>tubazioni</em>, <em>saldature_nodi</em>, <em>fosse_scavo</em>) con maschere Drag &amp; Drop ottimizzate per display touch, vincoli rigorosi (mappe valori, calendari editabili) e calcolo automatico delle geometrie ($length, $area).</li>
+            <li><strong>Confezionamento Offline (QField Sync):</strong> estrazione dell'ortofoto regionale (GSD 20 cm) tramite servizio WMS del Geoportale della Regione Toscana in formato leggero <strong>MBTiles</strong>, configurazione delle proprietà di sicurezza e pacchettizzazione per il rilievo scollegato su tablet Android.</li>
+            <li><strong>Rilievo in Campo e Controllo Qualità (QA/QC):</strong> digitalizzazione rapida delle condotte e dei nodi sul campo. In post-processing in ufficio, esecuzione di procedure massive tramite Calcolatore di Campi per l'aggancio spaziale automatico dei nodi orfani (<code>overlay_nearest</code> con tolleranza di 1 cm), associazione geometrica scavi-condotte (<code>overlay_intersects</code>) e normalizzazione booleana (<code>COALESCE</code>).</li>
+        </ul>
+
+        <!-- RISULTATO -->
+        <h3>Output</h3>
+        <p>Il risultato è un modello dati validato, consolidato e privo di errori topologici, corredato da stili cartografici ad alto contrasto (file <code>.qml</code>) studiati per la leggibilità sotto la luce solare diretta.
+        </p>
+        <p>Il database finale restituisce immediatamente le metriche lineari delle condotte posate e le superfici di ripristino stradale, pronte per la rendicontazione contabile.
+        </p>
+        
+        <!-- IMMAGINI (1 visibile + 5 nel carosello nascosto) -->
+        <div class="project-visual">
+            <!-- IMMAGINE PRINCIPALE VISIBILE -->
+            <img src="../images/10_QField/00_main_qfield.jpeg"
+                 data-full="../images/10_QField/00_main_qfield.jpeg" 
+                 data-caption="Tracciato completo rilevato su QField lungo Via Roma (Carrara) su ortofoto offline MBTiles (Clicca per sfogliare tutte le fasi tecniche)" 
+                 class="clickable-image" alt="Rilievo reti gas con QField a Carrara">
+            <p class="label">Tracciato completo su QField (clicca sull'immagine per sfogliare le schermate tecniche)</p>
+
+            <!-- IMMAGINI NASCOSTE CHE SI APRONO NEL CAROSELLO AL CLIC -->
+            <img src="../images/10_QField/01_designer_moduli.jpg"
+                 data-full="../images/10_QField/01_designer_moduli.jpg"
+                 data-caption="Fase 1 (QGIS): Progettazione delle maschere attributi con Drag & Drop Designer e relazioni 1:N"
+                 class="clickable-image" style="display: none;" alt="Designer moduli QGIS">
+
+            <img src="../images/10_QField/02_maschera_attributi.jpg"
+                 data-full="../images/10_QField/02_maschera_attributi.jpg"
+                 data-caption="Fase 1 (QGIS): Modulo attributi ottimizzato a colonna singola con liste chiuse e vincoli anti-errore"
+                 class="clickable-image" style="display: none;" alt="Maschera attributi tubazioni">
+
+            <img src="../images/10_QField/03_prima_tratta.jpg"
+                 data-full="../images/10_QField/03_prima_tratta.jpg"
+                 data-caption="Fase 2 (QField): Prima tratta posata da 12 m con etichetta dinamica, nodo di saldatura e fossa di scavo"
+                 class="clickable-image" style="display: none;" alt="Prima tratta posata in campo">
+
+            <img src="../images/10_QField/04_rilievo_tablet.jpeg"
+                 data-full="../images/10_QField/04_rilievo_tablet.jpeg"
+                 data-caption="Fase 2 (Campo): Digitalizzazione su tablet Android con barra di precisione GPS in tempo reale"
+                 class="clickable-image" style="display: none;" alt="Rilievo su tablet in cantiere">
+
+            <img src="../images/10_QField/05_tabella_qa_qc.jpg"
+                 data-full="../images/10_QField/05_tabella_qa_qc.jpg"
+                 data-caption="Fase 3 (QA/QC): Tabella attributi consolidata in ufficio dopo aggancio spaziale e bonifica dei valori NULL"
+                 class="clickable-image" style="display: none;" alt="Tabella attributi QA/QC">
+        </div>
+
+        <!-- CASI DI UTILIZZO -->
+        <h3>Casi di utilizzo</h3>
+        <ul class="use-case-list">
+            <li>Contabilità lavori e computo metrico estimativo di reti tecnologiche</li>
+            <li>Gestione delle varianti in corso d'opera e rilievo As-Built in trincea</li>
+            <li>Controllo qualità topologico (QA/QC) prima dell'archiviazione nel GIS aziendale</li>
+            <li>Rilievo sottoservizi in modalità offline senza connettività dati</li>
+        </ul>
+
+        <p class="tools">
+            Tools: QGIS | QField | QField Sync | GeoPackage | Spatial SQL | MBTiles | QA/QC
+        </p>
+    </div>
+
+</section>
+
+        <!-- FINE PROJECT 9 -->
+    </main>
+
+
+
+        <div class="back-to-top-container">
+        <a href="../index.html" class="btn-back-to-top">← Torna alla Home</a>
+    </div>
+
+    <!-- LIGHTBOX PER LO ZOOM E IL CAROSELLO DELLE IMMAGINI -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <span class="prev">&#10094;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Anteprima ingrandita">
+            <p id="caption"></p>
+        </div>
+        <span class="next">&#10095;</span>
+    </div>
+
+    <div id="footer-placeholder"></div>
+    <script src="../script.js"></script>
+</body>
+</html>

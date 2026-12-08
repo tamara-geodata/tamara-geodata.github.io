@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartografia multiscala - Tamara Geodata</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+ <!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+
+    <a href="../index.html" class="logo">Tamara Geodata</a>
+
+    <ul class="nav-links">
+
+      <!-- ANALISI -->
+      <li class="dropdown">
+        <span>Analisi territoriale</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project1.html"> LiDAR - Castello di Gorizia</a></li>
+          <li><a href="../projects/project2.html"> Geoprocessing - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- REMOTE -->
+      <li class="dropdown">
+        <span>Telerilevamento</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project3.html"> Analisi Multispettrale - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- 3D -->
+      <li class="dropdown">
+        <span>Modellazione 3D</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project4.html"> Modellazione 3D - Corno Bussola</a></li>
+        </ul>
+      </li>
+
+      <!-- CARTOGRAFIA -->
+      <li class="dropdown">
+        <span>Cartografia</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project5.html"> Cartografia multiscala - Città di Bologna</a></li>
+          <li><a href="../projects/project6.html"> Atlante vette Alpi Apuane</a></li>
+          <li><a href="../projects/project8.html"> Pannello informativo - Parco Valsarmassa</a></li>
+        </ul>
+      </li>
+
+      <!-- WEB -->
+      <li class="dropdown">
+        <span>Web GIS</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project7.html">Mappa web interattiva - Parco del Monte Avic</a></li>
+          <li><a href="../projects/project9.html">Rilievo reti gas QField - Carrara</a></li>
+        </ul>
+      </li>
+
+    <!-- CONTATTI -->
+      <li><a href="../index.html#contact">Contatti</a></li>
+
+    </ul>
+  </div>
+</nav>
+
+<!-- NAVIGAZIONE RAPIDA TRA I PROGETTI -->
+<div style="display: flex; justify-content: center; gap: 15px; margin-top: 25px; flex-wrap: wrap;">
+    <!-- Sul primo progetto (project1), il tasto precedente punta all'ultimo (project9) -->
+    <a href="project4.html" class="map-button">❮ Precedente</a>
+    <a href="../index.html#griglia-progetti" class="map-button">Griglia Progetti</a>
+    <a href="project6.html" class="map-button">Successivo ❯</a>
+</div>
+
+
+    <main>
+      
+    <!-- PROGETTO 5 - CARTOGRAFIA MULTISCALA --> 
+
+    <section id="project5" class="project-section active">
+    <h2>Cartografia multiscala - Città di Bologna</h2>
+
+    <div class="project-card">
+        
+        <h3>Descrizione</h3>
+        <p>Ho sviluppato una cartografia multiscala della città di Bologna con l'obiettivo di garantire coerenza visiva e leggibilità a diversi livelli di dettaglio, dalla scala territoriale (1:200.000) fino al dettaglio urbano (1:5.000).        </p>
+        <p>Il progetto si concentra sulla gestione della complessità informativa, adattando la rappresentazione cartografica in funzione della scala e dell'utente finale.
+        </p>
+
+        <!-- PROCESSO -->
+            <h3>Workflow</h3>
+            <p>La realizzazione della mappa ha previsto la progettazione di una simbologia dinamica e la gestione della visibilità dei layer in funzione della scala. Sono stati applicati:</p>
+            <ul class="use-case-list">
+            <li>classificazioni tramite simbologia categorizzata e graduata</li>
+            <li>regole di visualizzazione basate sulla scala</li>
+            <li>definizione di gerarchie visive per evitare sovraccarico informativo</li>
+            <li>utilizzo di espressioni per l'attivazione dinamica di simboli ed etichette</li>
+            <li>ottimizzazione delle etichette per ridurre sovrapposizioni e ridondanze</li>
+        </ul>
+
+
+        <!-- RISULTATO -->
+            <h3>Output</h3>
+            <p>Il risultato è una cartografia coerente e leggibile a tutte le scale, in grado di adattarsi progressivamente dal contesto territoriale alla dimensione urbana. 
+            </p>
+            <p>
+            La mappa mantiene chiarezza visiva e organizzazione delle informazioni, migliorando l'esperienza di lettura anche per utenti non tecnici.</p>
+            <p>La gestione della scala rappresenta un elemento chiave nella progettazione cartografica, permettendo di bilanciare dettaglio e sintesi senza compromettere la leggibilità.</p>
+	        
+    <!-- IMMAGINI -->
+    <div class="project-visual">
+        <!-- GRID -->
+    <div class="project-gallery">
+        <div>
+        <img src="../images/05_cartografia_multiscala/01_1-200000_small.webp" 
+            data-full="../images/05_cartografia_multiscala/01_1-200000.jpg" 
+            data-caption="La scala 1:200.000 offre una visione d’insieme delle reti di trasporto nell’area vasta attorno a Bologna." 
+            class="clickable-image" alt="Scala 1:200.000 città di Bologna">
+        	<p class="label">Scala 1:200.000</p>
+        </div>
+        <div>
+        <img src="../images/05_cartografia_multiscala/02_1-100000_small.webp" 
+            data-full="../images/05_cartografia_multiscala/02_1-100000.jpg" 
+            data-caption="Alla scala 1:100.000 si distinguono i principali corridoi autostradali e ferroviari; emerge anche la delimitazione delle zone 30 km/h." 
+            class="clickable-image" alt="Scala 1:100.000 città di Bologna">
+        	<p class="label">Scala 1:100.000</p>
+        </div>
+        <div>
+        <img src="../images/05_cartografia_multiscala/03_1-50000_small.webp" 
+            data-full="../images/05_cartografia_multiscala/03_1-50000.jpg" 
+            data-caption="La scala 1:50.000 consente di individuare le principali aree urbanizzate della periferia." 
+            class="clickable-image" alt="Scala 1:50.000 città di Bologna">
+        	<p class="label">Scala 1:50.000</p>
+        </div>
+        <div>
+        <img src="../images/05_cartografia_multiscala/04_1-25000_small.webp" 
+            data-full="../images/05_cartografia_multiscala/04_1-25000.jpg" 
+            data-caption="Alla scala 1:25.000 diventano riconoscibili i principali punti di interesse per la collettività (sanità, commercio, verde urbano)." 
+            class="clickable-image" alt="Scala 1:25.000 città di Bologna">
+        	<p class="label">Scala 1:25.000</p>
+        </div>
+        <div>
+        <img src="../images/05_cartografia_multiscala/05_1-10000_small.webp" 
+            data-full="../images/05_cartografia_multiscala/05_1-10000.jpg" 
+            data-caption="La scala 1:10.000 è adatta alla lettura del centro urbano: si evidenziano i principali poli storico-culturali e gli accessi alle APU (Aree Pedonali Urbane)." 
+            class="clickable-image" alt="Scala 1:10.000 città di Bologna">
+        	<p class="label">Scala 1:10.000</p>
+        </div>
+                <div>
+        <img src="../images/05_cartografia_multiscala/06_1-5000_small.webp" 
+            data-full="../images/05_cartografia_multiscala/06_1-5000.jpg" 
+            data-caption="Alla scala 1:5.000 il livello di dettaglio aumenta ulteriormente, permettendo l'inserimento di etichette descrittive e la lettura puntuale degli elementi." 
+            class="clickable-image" alt="Scala 1:5.000 città di Bologna">
+        	<p class="label">Scala 1:5.000</p>
+        </div>
+
+</div>
+
+        <!-- CASI DI UTILIZZO-->
+        <div class="cases-block">
+        <h3>Casi di utilizzo</h3>
+        <ul class="use-case-list">
+            <li>Supporto alla pianificazione urbanistica</li>
+            <li>Produzione cartografica per portali pubblici</li>
+            <li>Analisi territoriale multiscala</li>
+            <li>Comunicazione e divulgazione cartografica</li>
+        </ul>
+
+        <p class="tools">
+            Tools: QGIS | Cartography | Scale-dependent rendering | Labeling | Data visualization
+        </p>
+    </div>
+
+</section>
+        <!-- FINE PROJECT 5 -->
+
+    </main>
+
+
+
+        <div class="back-to-top-container">
+        <a href="../index.html" class="btn-back-to-top">← Torna alla Home</a>
+    </div>
+
+    <!-- LIGHTBOX PER LO ZOOM E IL CAROSELLO DELLE IMMAGINI -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <span class="prev">&#10094;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Anteprima ingrandita">
+            <p id="caption"></p>
+        </div>
+        <span class="next">&#10095;</span>
+    </div>
+
+    <div id="footer-placeholder"></div>
+    <script src="../script.js"></script>
+</body>
+</html>

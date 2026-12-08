@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pannello escursionistico - Tamara Geodata</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+ <!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+
+    <a href="../index.html" class="logo">Tamara Geodata</a>
+
+    <ul class="nav-links">
+
+      <!-- ANALISI -->
+      <li class="dropdown">
+        <span>Analisi territoriale</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project1.html"> LiDAR - Castello di Gorizia</a></li>
+          <li><a href="../projects/project2.html"> Geoprocessing - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- REMOTE -->
+      <li class="dropdown">
+        <span>Telerilevamento</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project3.html"> Analisi Multispettrale - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- 3D -->
+      <li class="dropdown">
+        <span>Modellazione 3D</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project4.html"> Modellazione 3D - Corno Bussola</a></li>
+        </ul>
+      </li>
+
+      <!-- CARTOGRAFIA -->
+      <li class="dropdown">
+        <span>Cartografia</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project5.html"> Cartografia multiscala - Città di Bologna</a></li>
+          <li><a href="../projects/project6.html"> Atlante vette Alpi Apuane</a></li>
+          <li><a href="../projects/project8.html"> Pannello informativo - Parco Valsarmassa</a></li>
+        </ul>
+      </li>
+
+      <!-- WEB -->
+      <li class="dropdown">
+        <span>Web GIS</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project7.html">Mappa web interattiva - Parco del Monte Avic</a></li>
+          <li><a href="../projects/project9.html">Rilievo reti gas QField - Carrara</a></li>
+        </ul>
+      </li>
+
+    <!-- CONTATTI -->
+      <li><a href="../index.html#contact">Contatti</a></li>
+
+    </ul>
+  </div>
+</nav>
+
+<!-- NAVIGAZIONE RAPIDA TRA I PROGETTI -->
+<div style="display: flex; justify-content: center; gap: 15px; margin-top: 25px; flex-wrap: wrap;">
+    <!-- Sul primo progetto (project1), il tasto precedente punta all'ultimo (project9) -->
+    <a href="project7.html" class="map-button">❮ Precedente</a>
+    <a href="../index.html#griglia-progetti" class="map-button">Griglia Progetti</a>
+    <a href="project9.html" class="map-button">Successivo ❯</a>
+</div>
+
+
+    <main>
+        
+         <!-- PROGETTO 8 - Pannello informativo escursionistico --> 
+    <section id="project8" class="project-section active">
+    <h2>Pannello informativo escursionistico - Parco della Valsarmassa (Provincia di Asti)</h2>
+
+    <div class="project-card">
+        
+        <h3>Descrizione</h3>
+        <p>Ho progettato un cartello informativo escursionistico per la Valsarmassa, sviluppato come esercizio finale di corso con l'obiettivo di integrare analisi territoriale, cartografia e comunicazione visiva in un unico prodotto.
+        </p>
+        <p>Il progetto è stato interamente ideato e realizzato in autonomia, concepito per simulare un contesto reale di installazione per la fruizione turistica e ambientale, con attenzione sia agli aspetti tecnici che alla leggibilità per l'utente finale.
+        </p>
+        <p>Visualizza la mappa interattiva: <a href="../pages/valsarmassa-map.html" target="_blank" rel="noopener noreferrer" class="map-button"> Apri la mappa →</a>
+        </p>
+
+
+        <!-- PROCESSO -->
+            <h3>Workflow</h3>
+            <p>Il lavoro ha combinato analisi GIS e progettazione grafica per trasformare dati geografici in un supporto informativo chiaro e accessibile.
+            </p>
+            <p>Sono stati sviluppati:</p>
+            <ul class="use-case-list">
+            <li>elaborazione dei percorsi escursionistici e dei dati altimetrici</li>
+            <li>creazione dei profili longitudinali per ogni itinerario</li>
+            <li>progettazione cartografica del pannello in formato A1</li>
+            <li>realizzazione delle schede percorso in formato A3 (atlante)</li>
+            <li>integrazione di contenuti descrittivi e simbolici per facilitare la lettura</li>
+        </ul>
+
+
+        <!-- RISULTATO -->
+            <h3>Output</h3>
+            <p>Il risultato è un sistema informativo composto da: 
+            </p>
+            <ul class="use-case-list">
+            <li>un cartello principale in formato A1</li>
+            <li>schede di dettaglio per ogni percorso</li>
+            <li>rappresentazioni altimetriche dei tracciati</li>
+        </ul>
+
+ <!-- IMMAGINI -->
+    <div class="project-visual">
+        <!-- MAIN -->
+        <img src="../images/08_Parco_Valsarmassa/01_Pannello_informativo_Valsarmassa_small.jpg" 
+        data-full="../images/08_Parco_Valsarmassa/01_Pannello_informativo_Valsarmassa.jpg"
+        data-caption="Pannello informativo escursionistico della Valsarmassa in formato A1"
+        class="clickable-image" alt="Pannello informativo Valsarmassa">   
+	    <p class="label">Pannello informativo escursionistico della Valsarmassa</p>
+
+        <!-- GRID -->
+    <div class="project-gallery">
+        <div>
+        <img src="../images/08_Parco_Valsarmassa/02_P1_Anello dei tre Comuni_small.jpg" 
+            data-full="../images/08_Parco_Valsarmassa/02_P1_Anello dei tre Comuni.jpg" 
+            data-caption="Scheda di dettaglio del percorso -P1 Anello dei tre Comuni- in formato A3" 
+            class="clickable-image" alt="Scheda dettaglio">
+        	<p class="label">Scheda di dettaglio di un singolo percorso</p>
+        </div>
+    <div>
+        <img src="../images/08_Parco_Valsarmassa/03_mappa_inquadramento_grid.jpg" 
+        data-full="../images/08_Parco_Valsarmassa/03_mappa_inquadramento_descr.jpg" 
+        data-caption="Particolare della mappa di inquadramento regionale del Parco della Valsarmassa" 
+        class="clickable-image" alt="Mappa inquadramento regionale">
+        <p class="label">Mappa di inquadramento regionale</p>
+        </div>
+
+    </div>
+</div>
+
+	        
+        <!-- CASI DI UTILIZZO-->
+        <h3>Casi di utilizzo</h3>
+        <ul class="use-case-list">
+            <li>Segnaletica escursionistica e pannelli informativi</li>
+            <li>Supporto alla fruizione turistica del territorio</li>
+            <li>Comunicazione cartografica per utenti non tecnici</li>
+            <li>Progettazione di materiali informativi per enti locali e parchi</li>
+        </ul>
+
+        <p class="tools">
+            Tools: QGIS | Cartography | Layout design | Print maps | Felt | Visual communication
+        </p>
+    </div>
+
+</section>   
+        
+        
+        <!-- FNE PROGETTO 8 -->
+    </main>
+
+
+
+        <div class="back-to-top-container">
+        <a href="../index.html" class="btn-back-to-top">← Torna alla Home</a>
+    </div>
+
+    <!-- LIGHTBOX PER LO ZOOM E IL CAROSELLO DELLE IMMAGINI -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <span class="prev">&#10094;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Anteprima ingrandita">
+            <p id="caption"></p>
+        </div>
+        <span class="next">&#10095;</span>
+    </div>
+
+    <div id="footer-placeholder"></div>
+    <script src="../script.js"></script>
+</body>
+</html>

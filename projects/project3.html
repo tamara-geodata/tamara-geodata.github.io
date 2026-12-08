@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisi multispettrale - Tamara Geodata</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+ <!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+
+    <a href="../index.html" class="logo">Tamara Geodata</a>
+
+    <ul class="nav-links">
+
+      <!-- ANALISI -->
+      <li class="dropdown">
+        <span>Analisi territoriale</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project1.html"> LiDAR - Castello di Gorizia</a></li>
+          <li><a href="../projects/project2.html"> Geoprocessing - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- REMOTE -->
+      <li class="dropdown">
+        <span>Telerilevamento</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project3.html"> Analisi Multispettrale - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- 3D -->
+      <li class="dropdown">
+        <span>Modellazione 3D</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project4.html"> Modellazione 3D - Corno Bussola</a></li>
+        </ul>
+      </li>
+
+      <!-- CARTOGRAFIA -->
+      <li class="dropdown">
+        <span>Cartografia</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project5.html"> Cartografia multiscala - Città di Bologna</a></li>
+          <li><a href="../projects/project6.html"> Atlante vette Alpi Apuane</a></li>
+          <li><a href="../projects/project8.html"> Pannello informativo - Parco Valsarmassa</a></li>
+        </ul>
+      </li>
+
+      <!-- WEB -->
+      <li class="dropdown">
+        <span>Web GIS</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project7.html">Mappa web interattiva - Parco del Monte Avic</a></li>
+          <li><a href="../projects/project9.html">Rilievo reti gas QField - Carrara</a></li>
+        </ul>
+      </li>
+
+    <!-- CONTATTI -->
+      <li><a href="../index.html#contact">Contatti</a></li>
+
+    </ul>
+  </div>
+</nav>
+
+<!-- NAVIGAZIONE RAPIDA TRA I PROGETTI -->
+<div style="display: flex; justify-content: center; gap: 15px; margin-top: 25px; flex-wrap: wrap;">
+    <!-- Sul primo progetto (project1), il tasto precedente punta all'ultimo (project9) -->
+    <a href="project2.html" class="map-button">❮ Precedente</a>
+    <a href="../index.html#griglia-progetti" class="map-button">Griglia Progetti</a>
+    <a href="project4.html" class="map-button">Successivo ❯</a>
+</div>
+
+
+    <main>
+       <!-- PROGETTO 3 - DATI MULTISPETTRALI --> 
+
+<section id="project3" class="project-section active">
+    <h2>Analisi multispettrale - Alpi Apuane (Toscana)</h2>
+
+    <div class="project-card">
+        <h3>Descrizione</h3>
+        <p>
+        Ho sviluppato un'analisi multispettrale dell'area delle Alpi Apuane utilizzando dati Sentinel-2 (Copernicus), con l'obiettivo di <strong> studiare la relazione tra copertura del suolo, stato della vegetazione e attività estrattive</strong>.
+        </p>
+        <p>
+        L'analisi si concentra sull'identificazione delle superfici di cava e delle aree di transizione ambientale, evidenziando come l'estrazione influenzi non solo il suolo nudo ma anche il contesto territoriale circostante.
+        La metodologia utilizzata integra diverse combinazioni di bande e indici spettrali per fornire una lettura comparata e critica del paesaggio.
+        </p>
+
+        <!-- ANALISI -->
+        <h3>Workflow</h3>
+        <p>Ho scaricato e preprocessato dati Sentinel-2 L2A, gestendo più tile e uniformando la risoluzione spaziale tramite operazioni di merge, riproiezione e resampling.</p>
+        <p>Ho costruito dataset raster multibanda e calcolato indici spettrali (NDVI, NDWI) per analizzare rispettivamente vegetazione e presenza di acqua o superfici riflettenti. 
+        Parallelamente, ho utilizzato combinazioni RGB alternative (tra cui 12-4-2 e 3-8-11) per evidenziare suolo nudo, aree agricole e pattern geomorfologici.</p>
+        <p>L'analisi è stata supportata da ritaglio su area di studio e confronto visivo tra diverse rappresentazioni, al fine di interpretare correttamente le risposte spettrali ed evitare letture semplificate dei dati.</p>
+        
+
+        <!-- RISULTATO-->
+        <h3>Output</h3>
+        <div class="cases-block">
+    <p>Il risultato consiste in una serie di visualizzazioni tematiche, risultato dell'elaborazione multispettrale, che permettono di distinguere chiaramente:</p>
+	<ul class="use-case-list">
+    <li>aree di cava e superfici estrattive</li>
+    <li>zone vegetate e relativo stato di salute</li>
+    <li>superfici di transizione (suolo nudo, aree agricole, ambienti degradati)</li>
+    <li>corpi idrici e superfici ad alta riflettanza</li>
+    </ul>
+    </div>
+    <p>L'analisi evidenzia come alcuni indici (es. NDWI) possano includere anche superfici non idriche, ma altamente riflettenti, come cave e aree industriali, rendendo necessaria <strong>un'interpretazione integrata di dati con altri indici</strong>. 
+        Il confronto tra le diverse rappresentazioni consente quindi una lettura più consapevole e approfondita delle dinamiche territoriali. 
+        Le superfici estrattive non emergono solo come suolo nudo, ma influenzano l'intero contesto territoriale, generando aree di transizione chiaramente visibili nelle analisi multispettrali.
+    </p>
+
+
+         <!-- IMMAGINI -->
+    <div class="project-visual">
+        <!-- MAIN -->
+        <img src="../images/03_multispettrale/01_Panoramica-Geologia_1600x900_MAIN_small.webp" 
+        data-full="../images/03_multispettrale/01_Panoramica-Geologia_1600x900_MAIN.jpg"
+        data-caption="Combinazione multispettrale che evidenzia suolo nudo e superfici rocciose. Le aree estrattive emergono con forte contrasto rispetto al contesto naturale."
+        class="clickable-image" alt="Analisi geologica multispettrale">   
+	    <p class="label"> Superfici estrattive e suolo nudo</p>
+
+        <!-- GRID -->
+    <div class="project-gallery">
+        <div>
+        <img src="../images/03_multispettrale/02aPanoramica-NDWI_small.webp" 
+            data-full="../images/03_multispettrale/02aPanoramica-NDWI_1200x800.jpg" 
+            data-caption="L'indice NDWI evidenzia acqua e superfici riflettenti. Le cave mostrano una risposta spettrale simile ai corpi idrici e alle aree industriali." 
+            class="clickable-image" alt="Analisi NDWI panoramica">
+        	<p class="label">Acqua e superfici riflettenti</p>
+        </div>
+    <div>
+        <img src="../images/03_multispettrale/02b_Zoom-NDWI_small.webp" 
+        data-full="../images/03_multispettrale/02b_Zoom-NDWI_1200x800.jpg" 
+        data-caption="Dettaglio delle aree di cava: superfici rocciose e lavorate vengono classificate in modo analogo all'acqua. L'immagine evidenzia i limiti interpretativi dell'indice se utilizzato senza confronto con altri dati." 
+        class="clickable-image" alt="Analisi NDWI focus">
+        <p class="label">Dettaglio aree estrattive</p>
+        </div>
+        <div>
+        <img src="../images/03_multispettrale/03a_Panoramica-Vegetazione_small.webp" 
+        data-full="../images/03_multispettrale/03a_Panoramica-Vegetazione_1200x800.jpg" 
+        data-caption="Distribuzione della copertura vegetale su scala territoriale. Le aree con vegetazione sana risultano ben evidenti e distinguibili dalle superfici prive o degradate." 
+        class="clickable-image" alt="Analisi aree vegetate panoramica">
+        <p class="label">Distribuzione e stato aree vegetate</p> 
+    </div>
+    <div>
+        <img src="../images/03_multispettrale/03b_Zoom-Vegetazione_small.webp" 
+        data-full="../images/03_multispettrale/03b_Zoom-Vegetazione_1200x800.png" 
+        data-caption="Dettaglio dell'impatto locale: le aree estrattive interrompono la continuità vegetale. Sono visibili anche le infrastrutture di cava, come piste e tornanti, integrate nel contesto montano." 
+        class="clickable-image" alt="Analisi aree vegetate focus">
+        <p class="label">Impatto locale su copertura vegetale</p> 
+    </div>
+    <div>
+        <img src="../images/03_multispettrale/04_Panoramica-NDVI_small.webp" 
+        data-full="../images/03_multispettrale/04_Panoramica-NDVI_1200x800.jpg" 
+        data-caption="Combinazione utile per distinguere vegetazione, suolo nudo e aree agricole. Le tonalità intermedie (giallo/oro) evidenziano superfici di transizione e zone potenzialmente degradate." 
+        class="clickable-image" alt="Analisi NDVI">
+        <p class="label">Agricoltura e superfici di transizione</p>
+         </div>
+    <div>
+        <img src="../images/03_multispettrale/05_Panoramica-Naturale_small.webp" 
+        data-full="../images/03_multispettrale/05_Panoramica-Naturale_1200x800_GRID.jpg" 
+        data-caption="Rappresentazione in colori reali. Dopo l'analisi multispettrale, le dinamiche territoriali risultano chiaramente leggibili anche in una visualizzazione apparentemente neutra." 
+        class="clickable-image" alt="Estrazione dati immagine naturale">
+        <p class="label">Lettura reale del territorio</p>
+    </div>
+
+</div>
+
+        <!-- CASI DI UTILIZZO-->
+<div class="cases-block">
+<h3>Casi di utilizzo</h3>
+<ul class="use-case-list">
+  <li>Analisi dell'impatto ambientale delle attività estrattive</li>
+  <li>Monitoraggio delle variazioni nella copertura del suolo</li>
+  <li>Identificazione di aree degradate o in transizione</li>
+  <li>Supporto a studi territoriali e pianificazione ambientale</li>
+  <li>Interpretazione avanzata di dati satellitari in contesti complessi</li>
+</ul>
+    </div>
+
+
+        <p class="tools">
+            Tools: QGIS | Sentinel2 | NDVI | Remote sensing | Multispectral analysis
+        </p>
+    </div>
+
+</section>
+
+         <!-- FINE PROJECT 3 -->
+        
+        </main>
+
+
+
+        <div class="back-to-top-container">
+        <a href="../index.html" class="btn-back-to-top">← Torna alla Home</a>
+    </div>
+
+    <!-- LIGHTBOX PER LO ZOOM E IL CAROSELLO DELLE IMMAGINI -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <span class="prev">&#10094;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Anteprima ingrandita">
+            <p id="caption"></p>
+        </div>
+        <span class="next">&#10095;</span>
+    </div>
+
+    <div id="footer-placeholder"></div>
+    <script src="../script.js"></script>
+</body>
+</html>

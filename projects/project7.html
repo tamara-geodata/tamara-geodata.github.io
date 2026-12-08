@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mappa Web - Tamara Geodata</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+ <!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+
+    <a href="../index.html" class="logo">Tamara Geodata</a>
+
+    <ul class="nav-links">
+
+      <!-- ANALISI -->
+      <li class="dropdown">
+        <span>Analisi territoriale</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project1.html"> LiDAR - Castello di Gorizia</a></li>
+          <li><a href="../projects/project2.html"> Geoprocessing - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- REMOTE -->
+      <li class="dropdown">
+        <span>Telerilevamento</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project3.html"> Analisi Multispettrale - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- 3D -->
+      <li class="dropdown">
+        <span>Modellazione 3D</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project4.html"> Modellazione 3D - Corno Bussola</a></li>
+        </ul>
+      </li>
+
+      <!-- CARTOGRAFIA -->
+      <li class="dropdown">
+        <span>Cartografia</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project5.html"> Cartografia multiscala - Città di Bologna</a></li>
+          <li><a href="../projects/project6.html"> Atlante vette Alpi Apuane</a></li>
+          <li><a href="../projects/project8.html"> Pannello informativo - Parco Valsarmassa</a></li>
+        </ul>
+      </li>
+
+      <!-- WEB -->
+      <li class="dropdown">
+        <span>Web GIS</span>
+        <ul class="dropdown-menu">
+          <li><a href="../projects/project7.html">Mappa web interattiva - Parco del Monte Avic</a></li>
+          <li><a href="../projects/project9.html">Rilievo reti gas QField - Carrara</a></li>
+        </ul>
+      </li>
+
+    <!-- CONTATTI -->
+      <li><a href="../index.html#contact">Contatti</a></li>
+
+    </ul>
+  </div>
+</nav>
+
+<!-- NAVIGAZIONE RAPIDA TRA I PROGETTI -->
+<div style="display: flex; justify-content: center; gap: 15px; margin-top: 25px; flex-wrap: wrap;">
+    <!-- Sul primo progetto (project1), il tasto precedente punta all'ultimo (project9) -->
+    <a href="project6.html" class="map-button">❮ Precedente</a>
+    <a href="../index.html#griglia-progetti" class="map-button">Griglia Progetti</a>
+    <a href="project8.html" class="map-button">Successivo ❯</a>
+</div>
+
+    <main>
+
+      <!-- PROGETTO 7 - WEB MAP Monte Avic --> 
+    <section id="project7" class="project-section active">
+    <h2>Mappa web interattiva - Parco del Monte Avic (Valle d'Aosta)</h2>
+
+    <div class="project-card">
+        
+        <h3>Descrizione</h3>
+        <p>Ho realizzato una mappa web interattiva dedicata ai principali percorsi escursionistici del Parco del Monte Avic (Valle d'Aosta), con l'obiettivo di rendere accessibili e consultabili informazioni territoriali in modo semplice e intuitivo.
+        </p>
+        <p>Visualizza la mappa interattiva: <a href="../pages/monte-avic-map.html" target="_blank" rel="noopener noreferrer" class="map-button"> Apri la mappa →</a>
+        </p>
+        <p>Il progetto integra dati geografici e contenuti informativi per supportare l'utente nella scelta dei percorsi e nella pianificazione delle attività outdoor.
+        </p>
+
+        <!-- PROCESSO -->
+            <h3>Workflow</h3>
+            <p>La mappa è stata sviluppata a partire dai tracciati escursionistici ufficiali, successivamente arricchiti con attributi informativi e collegamenti esterni.
+            </p>
+            <p>Sono stati applicati:</p>
+            <ul class="use-case-list">
+            <li>importazione e gestione dei tracciati escursionistici</li>
+            <li>integrazione di dati descrittivi per ogni percorso (difficoltà, tempi, segnaletica)</li>
+            <li>inserimento di link diretti alle pagine ufficiali del Parco per aggiornamenti</li>
+            <li>configurazione dell'interfaccia interattiva con strumenti di navigazione e ricerca</li>
+            <li>pubblicazione online tramite piattaforma web GIS</li>
+        </ul>
+
+
+        <!-- RISULTATO -->
+            <h3>Output</h3>
+            <p>Il risultato è una mappa interattiva che consente all'utente di esplorare i percorsi escursionistici in modo dinamico, accedendo rapidamente alle informazioni principali. 
+            </p>
+            <p>
+            L'integrazione con fonti ufficiali garantisce aggiornamenti costanti e aumenta l'affidabilità del contenuto.</p>
+        
+            <!-- IMMAGINI -->
+        <div class="project-visual">
+        <!-- MAIN -->
+            <img src="../images/07_Web_map_Monte_Avic/01a_web_map_monte_avic_small.webp"
+            data-full="../images/07_Web_map_Monte_Avic/01b_web_map_monte_avic.png" 
+            data-caption="Preview della mappa navigabile dei Sentieri del Parco del Monte Avic creata con il plugin QGIS2web" 
+            class="clickable-image" alt="Mappa web Monte Avic">
+	        <p class="label">Mappa web Sentieri del Parco del Monte Avic</p>
+	        
+
+        <!-- CASI DI UTILIZZO-->
+        <h3>Casi di utilizzo</h3>
+        <ul class="use-case-list">
+            <li>Supporto alla pianificazione di attività escursionistiche</li>
+            <li>Strumenti informativi per parchi naturali</li>
+            <li>Comunicazione e valorizzazione del territorio</li>
+            <li>Web mapping per utenti non tecnici</li>
+        </ul>
+
+        <p class="tools">
+            Tools: QGIS | Web mapping | Felt | Spatial data visualization | Interactive maps
+        </p>
+    </div>
+
+</section>    
+        
+ 
+        <!-- FINE PROJECT 7 -->
+    </main>
+
+
+
+        <div class="back-to-top-container">
+        <a href="../index.html" class="btn-back-to-top">← Torna alla Home</a>
+    </div>
+
+    <!-- LIGHTBOX PER LO ZOOM E IL CAROSELLO DELLE IMMAGINI -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <span class="prev">&#10094;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Anteprima ingrandita">
+            <p id="caption"></p>
+        </div>
+        <span class="next">&#10095;</span>
+    </div>
+
+    <div id="footer-placeholder"></div>
+    <script src="../script.js"></script>
+</body>
+</html>
