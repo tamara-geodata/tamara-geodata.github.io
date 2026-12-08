@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae - Tamara Ottaviani</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .cv-wrapper { max-width: 1100px; margin: 30px auto; padding: 0 20px; }
+        .cv-actions-top { display: flex; justify-content: center; gap: 15px; margin-bottom: 30px; flex-wrap: wrap; }
+        .cv-grid { display: flex; gap: 30px; align-items: flex-start; }
+        .cv-left { width: 310px; flex-shrink: 0; display: flex; flex-direction: column; gap: 20px; }
+        .cv-right { flex: 1; display: flex; flex-direction: column; gap: 25px; }
+        .cv-card { background-color: #124559; border: 1px solid #598392; border-radius: 10px; padding: 20px; }
+        .cv-card-dark { background-color: #01161E; border: 1px solid #598392; border-radius: 10px; padding: 20px; }
+        .cv-card h2, .cv-card-dark h2 { color: #EFF6E0; font-size: 1.15rem; border-bottom: 1px solid #598392; padding-bottom: 6px; margin-bottom: 15px; }
+        .cv-card p, .cv-card li, .cv-card-dark p, .cv-card-dark li { font-size: 0.92rem; line-height: 1.5; color: #EFF6E0; }
+        .cv-role { color: #AEC3B0; font-weight: bold; font-size: 0.95rem; margin-bottom: 8px; }
+        .cv-job { margin-bottom: 20px; padding-bottom: 15px; border-bottom: 1px dashed rgba(89, 131, 146, 0.4); }
+        .cv-job:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        .cv-badge-link { display: inline-block; font-size: 0.85rem; color: #AEC3B0; border-bottom: 1px dashed #AEC3B0; margin-left: 5px; }
+        @media (max-width: 850px) {
+            .cv-grid { flex-direction: column; }
+            .cv-left { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+
+
+<!-- NAVBAR CORRETTA PER PAGINA CERTIFICAZIONI -->
+<nav class="navbar">
+  <div class="nav-container">
+
+    <!-- Il logo ora torna correttamente alla pagina principale uscendo da 'pages' -->
+    <a href="../index.html" class="logo">Tamara Geodata</a>
+
+    <ul class="nav-links">
+
+      <!-- ANALISI TERRITORIALE -->
+      <li class="dropdown">
+        <span>Analisi territoriale</span>
+        <ul class="dropdown-menu">
+          <li><a href="../index.html#project1">LiDAR - Castello di Gorizia</a></li>
+          <li><a href="../index.html#project2">Geoprocessing - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- REMOTE SENSING -->
+      <li class="dropdown">
+        <span>Telerilevamento</span>
+        <ul class="dropdown-menu">
+          <li><a href="../index.html#project3">Analisi Multispettrale - Alpi Apuane</a></li>
+        </ul>
+      </li>
+
+      <!-- 3D & TERRAIN -->
+      <li class="dropdown">
+        <span>Modellazione 3D</span>
+        <ul class="dropdown-menu">
+          <li><a href="../index.html#project4">Modellazione 3D - Corno Bussola</a></li>
+        </ul>
+      </li>
+
+      <!-- CARTOGRAFIA -->
+      <li class="dropdown">
+        <span>Cartografia</span>
+        <ul class="dropdown-menu">
+          <li><a href="../index.html#project5">Cartografia multiscala - Città di Bologna</a></li>
+          <li><a href="../index.html#project6">Atlante vette Alpi Apuane</a></li>
+          <li><a href="../index.html#project8">Pannello informativo - Parco Valsarmassa</a></li>
+        </ul>
+      </li>
+
+      <!-- WEB GIS -->
+      <li class="dropdown">
+        <span>Web GIS</span>
+        <ul class="dropdown-menu">
+          <li><a href="../index.html#project7">Mappa web interattiva - Parco del Monte Avic</a></li>
+          <li><a href="../index.html#project9">Rilievo Reti Gas QField - Carrara</a></li>
+        </ul>
+      </li>
+
+      <!-- CONTATTI -->
+      <li><a href="../index.html#contact">Contatti</a></li>
+
+    </ul>
+  </div>
+</nav>
+
+
+    <header class="hero">
+        <h1>Tamara Ottaviani</h1>
+        <p class="subtitle">Specialista Tecnico Senior | Spatial &amp; Data Analyst</p>
+    </header>
+
+    <main class="cv-wrapper">
+        <div class="cv-actions-top">
+            <a href="../files/CV_Tamara_Ottaviani.pdf" target="_blank" class="map-button">Apri / Scarica CV (PDF)</a>
+            <a href="certificazioni.html" target="_blank" class="map-button">Vedi Certificazioni</a>
+            <a href="../index.html" class="map-button">Torna alla Home</a>
+        </div>
+
+        <div class="cv-grid">
+
+            <!-- COLONNA SINISTRA -->
+            <aside class="cv-left">
+                <div class="cv-card-dark">
+                    <h2>Contatti</h2>
+                    <p><strong>Tel:</strong> 347 17 01 891</p>
+                    <p><strong>Email:</strong> <a href="mailto:info@tamarageodata.it">info@tamarageodata.it</a></p>
+                    <p><strong>LinkedIn:</strong> <a href="https://linkedin.com" target="_blank">Tamara Ottaviani</a></p>
+                    <p><strong>GitHub:</strong><a href="https://github.com/tamara-geodata" target="_blank" rel="noopener noreferrer"> tamara-geodata</a>
+                </div>
+
+                <div class="cv-card">
+                    <h2>Profilo &amp; Bio</h2>
+                    <p>Professionista tecnica con vent'anni di esperienza consolidata nella gestione, verifica e controllo di commesse complesse nel settore delle costruzioni e delle reti infrastrutturali.</p>
+                    <p>Unisco la precisione della contabilità lavori e del disegno tecnico (AutoCAD) all'efficacia dei database relazionali (SQL) e dei sistemi GIS.</p>
+                </div>
+
+                <div class="cv-card-dark">
+                    <h2>Competenze</h2>
+                    <ul class="use-case-list">
+                        <li><strong>GIS:</strong> QGIS (analisi raster, LiDAR, geoprocessing, QField)</li>
+                        <li><strong>CAD:</strong> AutoCAD 2D/3D, progeCAD</li>
+                        <li><strong>Database:</strong> PostgreSQL, PostGIS, SQL (base)</li>
+                        <li><strong>Scripting:</strong> Python (base), R (in apprendimento)</li>
+                        <li><strong>Web GIS:</strong> QGIS Cloud, QGIS2web, QGIS2threejs</li>
+                        <li><strong>Web:</strong> HTML, CSS, Git, GitHub</li>
+                        <li><strong>Lingue &amp; Patente:</strong> Inglese A2 | Patente B</li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- COLONNA DESTRA -->
+            <section class="cv-right" style="margin: 0; padding: 0; background: transparent; box-shadow: none;">
+                
+                <div class="cv-card">
+                    <h2>Esperienza Professionale</h2>
+                    
+                    <div class="cv-job">
+                        <p class="cv-role">F.lli Frediani S.r.l. — Luni, SP (2023 – ad oggi)</p>
+                        <p><em>Mansione: Tecnico – Settore Reti Infrastrutturali</em></p>
+                        <ul class="use-case-list">
+                            <li>Analisi, verifica e gestione di dati tecnici e geospaziali relativi a reti (gas, acquedotto, fognature).</li>
+                            <li>Redazione e controllo contabilità lavori tramite elaborazione e validazione dati multi-fonte.</li>
+                            <li>Produzione e aggiornamento cartografie tecniche in ambiente CAD e GIS aziendale (GIS4GAS Esri).</li>
+                        </ul>
+                    </div>
+
+                    <div class="cv-job">
+                        <p class="cv-role">Progeco Engineering S.r.l. — Rocchetta Tanaro, AT (2021 – 2023)</p>
+                        <p><em>Mansione: Impiegata Ufficio Tecnico – Documentazione e Gestione Dati</em></p>
+                        <ul class="use-case-list">
+                            <li>Gestione dati tecnici e documentali su piattaforme digitali e verifica pratiche edilizie (Superbonus).</li>
+                            <li>Redazione computi metrici e quadri economici basati su dati strutturati.</li>
+                        </ul>
+                    </div>
+
+                    <div class="cv-job">
+                        <p class="cv-role">Studio Tecnico “Ingegneria” — Alessandria (2005 – 2021)</p>
+                        <p><em>Mansione: Collaborazione Tecnica – Disegno e Modellazione</em></p>
+                        <ul class="use-case-list">
+                            <li>Produzione elaborati tecnici CAD 2D/3D, rilievi architettonici/strutturali e documentazione tecnica (PSC, computi, capitolati).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="cv-card-dark">
+                    <h2>Istruzione &amp; Corsi Certificati</h2>
+                    <ul class="use-case-list">
+                        <li><strong>2026:</strong> Corso QField per QGIS e il rilievo in campo (30h) – Geoinnova </li>
+                        <li><strong>2026:</strong> Sistemi CAD Disegno Industriale | Cybersecurity 1 &amp; 2 | Basi di Dati – Univ. di Pisa </li>
+                        <li><strong>2026:</strong> Fotogrammetria Digitale &amp; Rilievi GPS – Unione Professionisti </li>
+                        <li><strong>2025:</strong> Corso QGIS Strumenti Avanzati (90h) &amp; Base-Avanzato (100h) – Geoinnova </li>
+                        <li><strong>2007:</strong> Abilitazione alla professione di Geometra</li>
+                        <li><strong>2005:</strong> Qualifica Tecnico di Sistemi CAD-Edile (600h) – EnAIP </li>
+                        <li><strong>1996:</strong> Diploma di Geometra</li>
+                    </ul>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="../script.js"></script>
+</body>
+</html>
+
+
+
+<div id="footer-placeholder"></div>
+<script src="../script.js"></script>
+
+    </main> <!-- Chiusura del main originale -->
+</body>
+</html>

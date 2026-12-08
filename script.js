@@ -3,6 +3,17 @@ document.addEventListener("DOMContentLoaded", () => {
     })
     // ... resto del codice
 
+// --- FOOTER UNICO CONDIVISO ---
+const footerPlaceholder = document.getElementById("footer-placeholder");
+if (footerPlaceholder) {
+    footerPlaceholder.innerHTML = `
+        <footer>
+            © 2026 Tamara Ottaviani | GIS & Spatial Data Portfolio 
+            <span style="opacity: 0.5; font-size: 0.8rem; margin-left: 10px;">v 1.4</span>
+        </footer>
+    `;
+}
+
     // --- LOGICA NAVIGAZIONE PROGETTI ---
     const previews = document.querySelectorAll(".sidebar-project");
     const sections = document.querySelectorAll(".project-section");
@@ -117,5 +128,6 @@ if (lightbox && lightboxImg && closeBtn) {
             showImage(currentIndex + 1);
         });        
     }
+
 }
 
